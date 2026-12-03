@@ -1,5 +1,5 @@
 <!-- Header banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14213D,100:0F766E&height=200&section=header&text=Sadeesha%20Sathsara&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Agentic%20Systems%20Developer%20%7C%20Full-Stack%20Engineer&descSize=18&descAlignY=58" alt="Sadeesha Sathsara banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14213D,100:0F766E&height=200&section=header&text=Sadeesha%20Sathsara&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Associate%20Software%20Engineer%20%7C%20Full-Stack&descSize=18&descAlignY=58" alt="Sadeesha Sathsara banner" />
 
 <div align="center">
 
